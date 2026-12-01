@@ -1,0 +1,23 @@
+# Environment files & secrets
+.env
+.env.local
+.env.*.local
+**/application-local.yml
+
+# Java / Maven
+**/target/
+*.jar
+*.war
+*.class
+
+# Node / Vite
+**/node_modules/
+**/dist/
+npm-debug.log*
+
+# IDEs & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
